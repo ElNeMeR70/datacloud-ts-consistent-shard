@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-consistent-shard",
+  "version": "1.0.0",
+  "description": "Jump Consistent Hash (Lamping & Veach) O(ln N) zero-memory shard router.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
